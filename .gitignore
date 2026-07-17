@@ -1,0 +1,29 @@
+## Java
+*.class
+*.jar
+*.war
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+## IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.class
+*.jar
+*.war
+target/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Logs
+*.log
+logs/
+
+## ENV
+.env
+application-local.yml
